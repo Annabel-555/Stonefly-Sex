@@ -1,3 +1,6 @@
+https://sexgenomicstoolkit.github.io/html/radsex/getting_started.html
+https://github.com/SexGenomicsToolkit/sgtr
+
 Installed RADSex through conda in its own environment
 
 ```
