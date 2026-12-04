@@ -1,7 +1,11 @@
+### FASTA or FASTQ files
+
 https://sexgenomicstoolkit.github.io/html/radsex/getting_started.html
 https://github.com/SexGenomicsToolkit/sgtr
 
 Installed RADSex through conda in its own environment
+
+Inputs for RADSex are fasta or fastq files.
 
 ```
 radsex process --input-dir ./samples --output-file markers_table.tsv --threads 16 --min-depth 1
@@ -25,4 +29,9 @@ sgtr
 radsex_map_circos()
 radsex_map_manhattan()
 ```
+
+### VCF Files
+
+### SAMtools depth
+https://www.htslib.org/doc/samtools-depth.html
 
