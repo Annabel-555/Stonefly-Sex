@@ -34,6 +34,8 @@ radsex_map_manhattan()
 
 ### VCF Files
 
-### SAMtools depth
-https://www.htslib.org/doc/samtools-depth.html
+I think use https://samtools.github.io/bcftools/bcftools.html#merge to merge them again into male and female
 
+#### VCFtools depth
+https://www.htslib.org/doc/samtools-depth.html
+or actually I think https://vcftools.sourceforge.net/man_latest.html can't remember why
