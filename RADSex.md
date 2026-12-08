@@ -16,7 +16,7 @@ radsex signif --markers-table markers_table.tsv --output-file markers.tsv --popm
 sgtr
 ```
 radsex_distrib(distribution.tsv)
-radsex_markers_depth(markers.tsv)
+radsex_marker_depths(markers.tsv)
 ```
 
 #### If we have a genome:
