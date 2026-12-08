@@ -12,8 +12,7 @@ radsex process --input-dir ./samples --output-file markers_table.tsv --threads 1
 radsex distrib --markers-table markers_table.tsv --output-file distribution.tsv --popmap popmap.tsv --min-depth 5 --groups M,F``
 radsex signif --markers-table markers_table.tsv --output-file markers.tsv --popmap popmap.tsv --min-depth 5 --groups M,F
 
-radsex process --input-dir samples --output-file coverage_table.tsv --threads 8 --min-cov 1
-
+radsex process --input-dir . --output-file C1coverage_table.tsv --threads 8 --min-depth 1
 ```
 
 sgtr
