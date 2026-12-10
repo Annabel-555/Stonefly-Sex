@@ -61,3 +61,25 @@ vcftools --gzvcf C1_F.vcf.gz --site-mean-depth --out C1F_depth
 runs quickly in terminal
 
 
+# R time!
+```
+F_C1<- read.table("C1F_depth.ldepth.mean", header=T)
+head(F_C1)
+
+M_C1 <- read.table("C1M_depth.ldepth.mean", header=T)
+head(M_C1)
+
+names(F_C1)[3]="F_MEAN_DEPTH"
+names(M_C1)[3]="M_MEAN_DEPTH"
+names(F_C1)[4]="F_VAR_DEPTH"
+names(M_C1)[4]="M_VAR_DEPTH"
+
+library(dplyr)
+full_join(F_C1, M_C1, by=c("CHROM" = "CHROM", "POS"="POS")) -> C1
+
+head(C1)
+C1[,7]<-C1[,3]/C1[,5]
+
+library(ggplot2)
+ggplot(data=C1, aes(x=POS, y=V7))+geom_point()
+```
