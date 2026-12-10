@@ -34,8 +34,30 @@ radsex_map_manhattan()
 
 ### VCF Files
 
-I think use https://samtools.github.io/bcftools/bcftools.html#merge to merge them again into male and female
+https://samtools.github.io/bcftools/bcftools.html#merge
+
+```
+#!/bin/bash -e
+#SBATCH--job-name=C2Mmerge
+#SBATCH--cpus-per-task=1
+#SBATCH--time=2:00:00
+#SBATCH--mem=4G
+
+module load Miniforge3/25.3.1-0
+module purge && module load Miniforge3
+source $(conda info --base)/etc/profile.d/conda.sh
+export PYTHONNOUSERSITE=1
+conda activate /nesi/nobackup/uoo03737/annabel/stoneflies/env
+
+bcftools merge M/_nesi*.vcf.gz -o C2_M.vcf.gz
+```
 
 #### VCFtools depth
-https://www.htslib.org/doc/samtools-depth.html
-or actually I think https://vcftools.sourceforge.net/man_latest.html can't remember why
+https://vcftools.sourceforge.net/man_latest.html
+
+```
+vcftools --gzvcf C1_F.vcf.gz --site-mean-depth --out C1F_depth
+```
+runs quickly in terminal
+
+
