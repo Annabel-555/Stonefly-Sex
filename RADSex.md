@@ -23,10 +23,12 @@ sgtr
 radsex_distrib(distribution.tsv)
 ```
 C1
-<img width="1863" height="1035" alt="image" src="https://github.com/user-attachments/assets/167158f5-6e22-4d05-a81b-9faf80bfff15" />
+<img width="1863" height="1158" alt="image" src="https://github.com/user-attachments/assets/2096e043-ca26-4a2c-82f1-64c3cc58bec5" />
+
 
 C2
-<img width="1863" height="1035" alt="image" src="https://github.com/user-attachments/assets/30e43b71-39c2-4dea-aeec-c02861179ab4" />
+<img width="1863" height="1158" alt="image" src="https://github.com/user-attachments/assets/922c97b9-a610-4cbe-9a3b-b452c90285f5" />
+
 
 ```
 radsex_marker_depths(markers.tsv)
