@@ -45,11 +45,13 @@ sgtr
 radsex_map_circos()
 ```
 C1
-<img width="1729" height="1062" alt="image" src="https://github.com/user-attachments/assets/1a867996-1f01-42ca-9b90-0f4fd92ddca3" />
+<img width="2062" height="1481" alt="image" src="https://github.com/user-attachments/assets/ee27809c-a869-4ee7-b472-29a6ea5a8657" />
+
 
 
 C2
-<img width="1729" height="1062" alt="image" src="https://github.com/user-attachments/assets/dbceaaa5-f031-4705-a816-75fe377dc0cc" />
+<img width="2062" height="1481" alt="image" src="https://github.com/user-attachments/assets/d1ce2990-74c2-46c7-aaef-f4b51fdb2318" />
+
 
 
 ```
