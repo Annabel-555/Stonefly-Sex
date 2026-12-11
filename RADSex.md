@@ -10,7 +10,8 @@ Inputs for RADSex are fasta or fastq files.
 ```
 radsex process --input-dir ./C2/forward --output-file FOR_C2_markers_table.tsv --threads 4 --min-depth 1
 
-radsex distrib --markers-table markers_table.tsv --output-file distribution.tsv --popmap popmap.tsv --min-depth 5 --groups M,F
+radsex distrib --markers-table FOR_C2_markers_table.tsv --output-file FOR_C2_distribution.tsv --popmap FOR_C2_popmap.tsv --mi
+n-depth 5 --groups M,F
 
 radsex signif --markers-table markers_table.tsv --output-file markers.tsv --popmap popmap.tsv --min-depth 5 --groups M,F
 
