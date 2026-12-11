@@ -43,8 +43,25 @@ radsex map --markers-file markers_table.tsv --output-file alignment_results.tsv 
 sgtr
 ```
 radsex_map_circos()
+```
+C1
+<img width="1729" height="1062" alt="image" src="https://github.com/user-attachments/assets/1a867996-1f01-42ca-9b90-0f4fd92ddca3" />
+
+
+C2
+<img width="1729" height="1062" alt="image" src="https://github.com/user-attachments/assets/dbceaaa5-f031-4705-a816-75fe377dc0cc" />
+
+
+```
 radsex_map_manhattan()
 ```
+C1
+<img width="1729" height="1062" alt="image" src="https://github.com/user-attachments/assets/c2f452de-0bc4-452e-ad43-88b996b92a55" />
+
+C2
+<img width="1729" height="1062" alt="image" src="https://github.com/user-attachments/assets/530488bb-a3f5-4d74-b80c-b14bc3028213" />
+
+
 
 ### VCF Files
 
