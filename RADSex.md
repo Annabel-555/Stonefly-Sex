@@ -8,8 +8,10 @@ Installed RADSex through conda in its own environment
 Inputs for RADSex are fasta or fastq files.
 
 ```
-radsex process --input-dir ./samples --output-file markers_table.tsv --threads 16 --min-depth 1
-radsex distrib --markers-table markers_table.tsv --output-file distribution.tsv --popmap popmap.tsv --min-depth 5 --groups M,F``
+radsex process --input-dir ./C2/forward --output-file FOR_C2_markers_table.tsv --threads 4 --min-depth 1
+
+radsex distrib --markers-table markers_table.tsv --output-file distribution.tsv --popmap popmap.tsv --min-depth 5 --groups M,F
+
 radsex signif --markers-table markers_table.tsv --output-file markers.tsv --popmap popmap.tsv --min-depth 5 --groups M,F
 
 radsex process --input-dir . --output-file C1coverage_table.tsv --threads 8 --min-depth 1
@@ -18,8 +20,17 @@ radsex process --input-dir . --output-file C1coverage_table.tsv --threads 8 --mi
 sgtr
 ```
 radsex_distrib(distribution.tsv)
+```
+C1
+<img width="1863" height="1035" alt="image" src="https://github.com/user-attachments/assets/167158f5-6e22-4d05-a81b-9faf80bfff15" />
+
+C2
+<img width="1863" height="1035" alt="image" src="https://github.com/user-attachments/assets/30e43b71-39c2-4dea-aeec-c02861179ab4" />
+
+```
 radsex_marker_depths(markers.tsv)
 ```
+
 
 #### If we have a genome:
 ```
